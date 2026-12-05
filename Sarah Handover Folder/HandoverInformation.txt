@@ -1,0 +1,75 @@
+Everything we need to give you is in this folder, including all relevant designs and the website code for you to download and host on your own platform of choosing!
+All our design files are in this folder, there is also access to them in the Figma (https://www.figma.com/design/6qgGR3U2gI156h4Q3tUYcl/Lost-Ground?node-id=3-4&p=f&t=LAkvG7TbYA6AEbHW-0) (make a copy and edit from there)
+The adobe illustrator file is also here (Infographic.ai) which lets you edit the text in adobe.
+If anything goes wrong here, the folder is also on our GitHub repository (https://github.com/leahcrawford05/CM3130---Caffeine-Lovers) where you click the Code dropdown and Download ZIP.
+The current site is live at (https://lostground.netlify.app/)
+
+You will need to extract the files by right clicking the .zip folder, and clicking Extract :)
+
+
+The current site
+The website is a working demo. It has all four pages (Home, About, Shop, Contact), it works on phones and computers, and you can click through everything. But some parts only pretend to work:
+- The basket works, but the Checkout button does nothing. No one can pay yet.
+- The contact form and newsletter forms don't send anything. Messages go nowhere.
+- The phone number, email address and social media links are examples, not your real ones.
+- The product photos are mock ups made with AI, not real photos of your product.
+- The website is not online on your own web address yet.
+
+Things you will need to do going forward to maintain your site and get ready for selling products
+1. Choose how to sell online
+This is the biggest decision. You have two simple options:
+- Option A (easiest): Move the shop to Shopify. Shopify takes care of payments, stock, delivery prices and order emails for you. A web designer can rebuild our design as a Shopify theme. It costs a monthly fee.
+- Option B (cheaper each month): Keep our website and add payments to it, for example with Stripe Payment Links or a Shopify Buy Button. You pay a small fee for each sale, but you will need to manage orders and stock more by hand.
+We recommend Option A if you plan to sell a lot or add more products later.
+
+2. Hosting and domain
+- Buy a domain (your web address), for example lostandground.co.uk.
+- Choose hosting (where the website lives online), for example Hostinger or Netlify. If you choose Shopify, hosting is included.
+- Buy both on your own account in your own name, so you always own them.
+- Make sure the website has SSL (the little padlock in the browser). Most hosting includes it for free.
+
+3. Payments
+- Open a business account with your payment provider (Shopify Payments, Stripe or PayPal) and connect your bank account.
+- Set your delivery prices and decide where you will deliver (UK only to start).
+- Place one test order before you launch, to check everything works.
+
+4. Forms and emails
+- Connect the contact form to your email, for example with Formspree or Netlify Forms (or the built in Shopify form).
+- Connect the newsletter sign up to an email tool, for example Mailchimp or Klaviyo.
+- Set up a business email, for example hello@yourdomain.co.uk.
+
+5. Replace the example content
+- Add your real phone number, email address and social media links.
+- Add the real ingredients, sizes and prices for each product.
+- Replace the AI photos with real photos of your jars before you launch.
+- Check the FAQ answers and the coffee journey infographic are correct.
+
+6. Legal pages and data protection
+- Add a Privacy Policy page (the link in the footer is empty for now).
+- Add Terms and Conditions, plus Shipping and Returns pages.
+- If you add Google Analytics or similar, you will need a cookie banner.
+- Register with the ICO (Information Commissioner's Office) and pay the data protection fee, because you will store customers' names and addresses.
+
+7. Before you sell skincare in the UK
+Cosmetics have their own rules. Before selling, you need:
+- A safety assessment (CPSR) for each product, done by a qualified safety assessor.
+- To name a "Responsible Person" (this can be you) and register each product on the UK government's SCPN portal.
+- A full ingredient list (INCI) on the label and on the website.
+- Only claims you can prove, for example "no microplastics".
+
+8. After launch
+- Add your shop to Google Business Profile so people can find you.
+- Keep the website updated, check that orders and forms still work every month, and renew your domain every year.
+
+What we are giving you (site related)
+- All the website files (code, photos, fonts)
+- The logo pack (all versions and colours)
+- The For Him and For Her jar labels (print ready PDF and PNG)
+
+We'd recommend asking a web developer to help with steps 1 to 4. They're the technical part, and we've built the website so it's easy to hand over.
+
+If you have any questions let us know, we are happy to respond in the same groupchat we've been using! Good luck with the launch and thank you for being such a lovely client!! :)
+
+Best wishes,
+The Caffeine Lovers team
+```
